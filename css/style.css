@@ -1,52 +1,60 @@
 p {
-    color:green;
+    color:darkgreen;
+    font-family: Arial, Helvetica, sans-serif;   
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: justify;
 }
 h1 {
-    font-size: 36px;
+    font-size: 32px;
     font-family: Arial;
     font-weight: bold;
+    color: darkblue;
 }
+
 body{
     background-color: lightblue;
 
 }
-#about {
-    background-color: aqua;
-    padding: 20px;
+#about, #skills, #learningjourney, #education {
+    padding: 25px;
     margin: 20px;
     text-align: center;
 }
-h1 {
-    color: black;
-
+#about{
+    background-color: aqua;
 }
+
 h2{
     font-size: 24px;
     font-weight: bold;
 }
 
-p {
-    font-family: Arial, Helvetica, sans-serif;   
-    font-size: 18px;
-}
+
 #skills{
     background-color:lightcyan ;
-    padding: 25px;
-    margin:15px ;
     color:darkblue;
-    text-align: left;
 }
 #learningjourney{
     background-color:bisque;
-    padding:20px;
-    margin:20px;
 }
 #education{
     background-color:lightyellow;
-    padding:30px;
-    margin: 20px;
-    text-align: center;
 }
 
+.nav a {
+    color:darkgreen;
+    font-size: 18px;
+    font-weight: bold;
+    padding:10px;
+    text-decoration: none;
+}
+
+h2, h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color:darkblue;
+    text-align: center;
+}
 
 
