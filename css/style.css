@@ -7,7 +7,7 @@ p {
 }
 h1 {
     font-size: 32px;
-    font-family: Arial;
+    font-family: Arial, Helvetica, sans-serif;
     font-weight: bold;
     color: darkblue;
 }
@@ -20,26 +20,23 @@ body{
     padding: 25px;
     margin: 20px;
     text-align: center;
+    border-radius: 2px;
 }
 #about{
     background-color: aqua;
 }
 
-h2{
-    font-size: 24px;
-    font-weight: bold;
-}
 
 
 #skills{
-    background-color:lightcyan ;
+    background-color:aquamarine ;
     color:darkblue;
 }
 #learningjourney{
-    background-color:bisque;
+    background-color:antiquewhite;
 }
 #education{
-    background-color:lightyellow;
+    background-color:light blue;
 }
 
 .nav a {
@@ -47,7 +44,15 @@ h2{
     font-size: 18px;
     font-weight: bold;
     padding:10px;
-    text-decoration: none;
+    text-decoration:none;
+    border-radius:2px ;
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+    transition-duration: 0.3s;
+}
+.nav a:hover{
+    color:aliceblue;
+    background-color: aqua;
 }
 
 h2, h3 {
