@@ -1,0 +1,119 @@
+/*Q1. CSS Cascade – Same Element
+Task: Create a webpage containing one heading and one paragraph.
+
+Requirements:
+- Apply red colour to the heading using an element selector.
+- Apply blue colour to the same heading using another CSS rule.
+- Add a third rule with green colour.
+- Experiment by changing the order of these rules.
+- Observe which colour appears. */
+
+h1{
+    color: red;
+}
+
+h1{
+    color:blue;
+}
+h1{
+    color:green;
+}
+/*Q2 – CSS Inheritance
+Create a parent div containing:
+- One heading.
+- Two paragraphs.
+Requirements:
+1. Set the parent's text colour to dark blue.
+2. Set its font family to Arial.
+3. Set its font size to 20px.
+4. Give the second paragraph a different text colour.
+5. Observe which styles are inherited.*/
+
+div {
+    color:darkblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+
+}
+.special {
+    color:blue;
+}
+p{
+    color:inherit;
+}
+h1{
+    color:inherit;
+}
+
+
+
+/* Q3 – Non-Inherited Properties
+Now let's practise background colours and borders.
+
+Task: Create a parent section containing:
+- One heading.
+- One paragraph.
+- One child div.
+Requirements:
+1. Give the parent a yellow background.
+2. Apply a 2px solid red border to the parent.
+3. Check whether the child automatically receives the parent's background and border.
+4. Give the child its own background and border.*/
+
+#parent{
+    background-color: yellow;
+    border: 2px solid red;
+
+}
+
+.child{
+    background-color: inherit;
+    border: inherit;
+}
+
+/*Q4 – CSS Global Values
+Now practise inherit, initial, and unset.
+
+Task: Create a parent div containing three paragraphs.
+
+Requirements:
+1. Set the parent text colour to purple.
+2. First paragraph: use color: inherit.
+3. Second paragraph: use color: initial.
+4. Third paragraph: use color: unset.
+5. Observe the difference between all three.*/
+
+div {
+    color:purple;
+
+}
+
+p{
+    color:inherit;
+}
+.special{
+    color:initial;
+}
+.specail{
+    color:unset;
+}
+
+/*CSS Specificity and Cascade
+Final Practical Question
+Create an HTML page with one paragraph having both an ID and a class.
+Requirements
+1. Apply red colour using an element selector.
+2. Apply blue colour using a class selector.
+3. Apply green colour using an ID selector.
+4. Change the order of CSS rules.
+5. Observe which selector wins and explain why.*/
+
+p {
+    color:red;
+}
+.class{
+    color:blue;
+}
+#id{
+    color:green;
+}
