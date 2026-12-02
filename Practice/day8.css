@@ -117,3 +117,39 @@ p {
 #id{
     color:green;
 }
+
+/*day 8 partt 2 question 1 */
+
+p {
+    color:red;
+}
+
+.demo {
+    color:blue;
+}
+.heading{
+    color:green;
+
+}
+#main-heading{
+    color:purple;
+}
+div p{
+    color:red;
+}
+.text{
+    color:blue;
+}
+#container p{
+    color:red;
+}
+.box .text{
+    color:green;
+}
+
+.card{
+    color:red;
+}
+.card{
+    color:blue;
+}
