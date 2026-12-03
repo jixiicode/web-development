@@ -94,7 +94,7 @@ p{
 .special{
     color:initial;
 }
-.specail{
+.special{
     color:unset;
 }
 
@@ -152,4 +152,48 @@ div p{
 }
 .card{
     color:blue;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color:darkblue;
+    background-color: lightgray;
+}
+
+#main-container{
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color:white;
+}
+
+h1{
+    font-size: 36px;
+    text-align: center;
+    font-weight: bold;
+    color:darkblue;
+}
+
+.card{
+    background-color: lightcyan;
+    padding:20px;
+    margin: 20px;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+}
+
+.card button{
+    background-color: darkblue;
+    color:white;
+    padding: 10px 20px;
+    border:none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: darkblue;
+    color:white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
 }
