@@ -45,3 +45,54 @@
     border: 5px solid;
     box-sizing:border-box;
 }
+#cat {
+    width:350px;
+    padding:20px;
+    margin:30px auto;
+    border:2px solid;
+    border-radius: 15px;
+    box-shadow:0px 4px 8px grey;
+    box-sizing: border-box;
+}
+#cat img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+
+}
+#cat h2 {
+    color:darkblue;
+    font-size:26px;
+    text-align: center;
+    margin:15px 0;
+}
+#cat p{
+    color:darkgreen;
+    font-size: 18px;
+    text-align: center;
+    margin:10px 0 20px;
+}
+#cat ul{
+    padding:10px;
+    margin:15px 20px;
+    background-color: lightyellow;
+    border-radius: 10px;
+    list-style-type:none;
+    text-align: center;
+}
+#cat button {
+    padding: 10px 20px;
+    background-color: darkblue;
+    color: white;
+    border:none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor:pointer;
+    transition: 0.3s;
+    
+}
+#cat button:hover{
+    background-color: royalblue;
+    color:white;
+    
+}
