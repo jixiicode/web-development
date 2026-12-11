@@ -1,0 +1,37 @@
+.card1, .card2, .card3{
+    width:300px;
+    height:180px;
+    position: relative;
+}
+.card1{
+    position:relative;
+    display: block;
+    background-color: blue;
+    top:20px;
+    display: none;
+}
+.card2{
+    position:fixed;
+    display: inline;
+    background-color: lightblue;
+    left:20px;
+}
+.card3 {
+    position:sticky;
+    top:20px;
+    display: inline-block;
+    background-color: blueviolet;
+}
+.card4{
+    visibility: hidden;
+    background-color: brown;
+    right:20px;
+    
+} 
+.badge {
+    position:absolute;
+    background-color: red;
+    color:white;
+    top:20px;
+    right:20px;
+}

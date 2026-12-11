@@ -1,0 +1,90 @@
+:root {
+    --color-primary: #1a0f07;
+    --color-secondary: #fff6ec;
+    --color-bg: #f7931e;
+    --color-surface: #fff6ec;
+    --color-text: #2b1b10;
+    --color-heading: #1a0f07;
+    --color-border: rgba(26, 15, 7, 0.25);
+    --color-accent: #f7931e;
+}
+p {
+    color:red;
+}
+.home {
+    font-weight: bold;
+}
+#about h1 {
+    background-color: blue;
+}
+h1, h2, h3 {
+    font-size:23px;
+}
+.contact p{
+    color: #fff6ec;
+}
+p{
+    color:pink;
+}
+p{
+    color:blue;
+}
+p{
+    color:inherit;
+}
+.about{
+    background-color: orange;
+}
+#about{
+    background-color: aliceblue ;
+}
+h5{
+    color:blue !important;
+}
+.box1{
+    width:200px;
+    height:200px;
+    border: 3px solid black;
+    margin:25px;
+    box-sizing: border-box;
+}
+.box2{
+    width:200px;
+    height:200px;
+    border: 3px solid black;
+    margin:25px;
+    box-sizing:content-box;
+}
+h1{
+    font-size: 32px;
+    font-weight: bold;
+    color:#1a0f07;
+
+}
+.education{
+    color:rgb(26, 15, 7)
+}
+.projects{
+    color:rgba(26, 15, 7, 0.25)
+}
+button{
+    color:hsl(2, 2, 3)
+}
+#share{
+    background-color: #f7931e;
+    background-size: cover;
+    border: 2px dashed;
+    box-shadow: inset;
+}
+body{
+    background-color:initial;
+    visibility: hidden;
+    display: inline-block;
+}
+p{
+    display:none;
+}
+.badge{
+    position: absolute;
+    display:block;
+}
