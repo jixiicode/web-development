@@ -1,0 +1,77 @@
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 20px;
+    font-size: 9px;
+}
+h1{
+    font-size: 10px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    text-decoration: none;
+    color:black;
+    padding: 2px;
+    transition: 0.3s;
+}
+nav a:hover{
+    color:aqua ;
+    background-color: blue;
+    border-radius: 15%;
+}
+.cards-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px;
+    justify-content: center;
+}
+.card{
+    background-color: bisque;
+    padding: 20px;
+    border: 2px solid red ;
+    border-radius: 10%;
+    width: 250px;
+}
+.card h2{
+    color:red;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+.card p{
+    color:blueviolet;
+    line-height: 20px;
+}
+.card button{
+    background-color: #FFFFFF;
+    color:black;
+    padding: 10px;
+    border: none;
+    border-radius: 10%;
+    transition: 0.5s;
+}
+.card button:hover{
+    color:white;
+    background-color: black;
+}
+.profile-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: bisque;
+    padding: 20px;
+    border:2px solid red;
+    border-radius:10%;
+    flex-wrap: wrap;
+    margin:10px;
+    gap:20px;
+}
+.profile-info{
+    padding: 20px;
+    color:black;
+}
