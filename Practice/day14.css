@@ -75,3 +75,10 @@ nav a:hover{
     padding: 20px;
     color:black;
 }
+.card-container{
+    display:flex;
+    gap:20px;
+    background-color: aliceblue;
+    justify-content: center;
+    flex-wrap: wrap;
+}
