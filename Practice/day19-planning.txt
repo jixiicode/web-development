@@ -1,0 +1,116 @@
+# DAY 19 – RESPONSIVE BUSINESS WEBSITE
+## PROJECT PLANNING DOCUMENT
+
+### 1. BUSINESS INFORMATION
+
+Business Name: Tristara IT Solutions
+
+Business Category: IT Solutions Company
+
+Website Type: Responsive Business Website
+
+Project Objective:
+To develop a professional, modern and responsive business website that presents the company's services, projects, business information and contact details.
+
+### 2. COLOUR PALETTE
+
+Primary Colour: Midnight Navy – #101827
+
+Accent Colour: Electric Blue – #2563EB
+
+Background Colour: Light Background – #F8FAFC
+
+Card Colour: White – #FFFFFF
+
+Secondary Text Colour: Slate Grey – #64748B
+
+Border Colour: Soft Border – #E2E8F0
+
+### 3. TYPOGRAPHY
+
+Heading Font: Poppins
+
+Body Font: Inter
+
+Button Font: Inter
+
+### 4. WEBSITE VISUAL STYLE
+
+- Modern and professional technology-company design.
+- Clean and organised layout.
+- Navy and electric-blue colour combination.
+- Rounded cards and buttons.
+- Consistent spacing and alignment.
+- Smooth hover transitions.
+- Responsive design for mobile, tablet and desktop.
+
+### 5. WEBSITE SECTION PLANNING
+
+1. Header & Navigation
+2. Hero Section
+3. About Us
+4. Our Services
+5. Why Choose Us
+6. Projects / Portfolio
+7. Contact Us
+8. Footer
+
+### 6. CSS LAYOUT PLANNING
+
+Flexbox:
+- Header and navigation.
+- Hero section.
+- Why Choose Us section.
+- Contact section.
+
+CSS Grid:
+- Services section.
+- Projects / Portfolio section.
+
+Media Queries:
+- Mobile responsiveness.
+- Tablet responsiveness.
+- Desktop layout adjustments.
+
+### 7. RESPONSIVE DESIGN PLAN
+
+Desktop:
+- Horizontal navigation.
+- Multi-column service and project cards.
+- Spacious layouts.
+
+Tablet:
+- Adjusted spacing and card columns.
+- Flexible section layouts.
+
+Mobile:
+- Compact navigation.
+- Single-column card layouts.
+- Responsive images.
+- Appropriate font sizes and padding.
+
+### 8. PROJECT FILE STRUCTURE
+
+responsive-business-website/
+│
+├── index.html
+├── css/
+│   └── style.css
+├── images/
+├── assets/
+└── README.md
+
+### 9. DEVELOPMENT PLAN
+
+- Complete the initial HTML5 structure.
+- Create an external CSS stylesheet.
+- Apply global styles and CSS variables.
+- Design the header and navigation.
+- Develop individual website sections.
+- Apply Flexbox and CSS Grid.
+- Add responsive media queries.
+- Test the website on different screen sizes.
+- Perform final browser testing and code review.
+- Upload the completed project to GitHub.
+
+Project Status: Planning Completed / Development In Progress
