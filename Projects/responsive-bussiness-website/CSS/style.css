@@ -330,7 +330,6 @@ nav a:hover{
     #home img{
         width: 80%;
         max-width: 500px;
-        flex-shrink: 0;
     }
     .services-grid{
         grid-template-columns: repeat(2, 1fr);
@@ -398,6 +397,9 @@ nav a:hover{
     }
     #contact form{
         width: 100%;
+    }
+    .hero-actions{
+        justify-content: center;
     }
     footer a{
         display: inline-block;
