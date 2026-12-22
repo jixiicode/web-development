@@ -30,6 +30,9 @@ header{
     display:flex;
     justify-content: space-between;
     align-items: center;
+    position: sticky;
+    top:0;
+    z-index: 1000;
 }
 nav{
     display: flex;
@@ -47,6 +50,8 @@ nav a{
     align-items: center;
     justify-content: space-between;
     gap:40px;
+    flex-direction: row;
+    text-align: left;
 }
 #home p:first-of-type{
     color:var(--accent-color);
@@ -76,7 +81,7 @@ nav a{
     padding: 12px 24px;
     border-radius: 8px;
     font-weight: 600;
-    margin-right: 10px;
+    margin-right: 0px;
     transition: 0.3s ease;
 }
 #home a:hover{
@@ -125,6 +130,7 @@ nav a{
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap:25px;
+    position: relative;
 }
 .service-card{
     background-color: var(--white);
@@ -132,11 +138,13 @@ nav a{
     border:1px solid var(--border-color);
     border-radius: 12px;
     text-align: left;
+    
 }
 .service-card h3{
     font-size: 20px;
     color:var(--primary-color);
     margin-bottom: 12px;
+    
 }
 .service-card p{
     font-size: 15px;
@@ -321,6 +329,8 @@ nav a:hover{
     }
     #home img{
         width: 80%;
+        max-width: 500px;
+        flex-shrink: 0;
     }
     .services-grid{
         grid-template-columns: repeat(2, 1fr);
@@ -330,6 +340,11 @@ nav a:hover{
     }
     .feature-card{
     flex: 1 1 250px;
+}
+.hero-content{
+    width:100%;
+    max-width: 600px;
+    text-align: center;
 }
 }
 @media (max-width: 480px){
@@ -342,6 +357,10 @@ nav a:hover{
     }
     nav{
         gap: 12px;
+        width:100%;
+        justify-content: center;
+        column-gap: 15px;
+        row-gap: 12px;
     }
     nav a{
         font-size: 13px;
@@ -354,6 +373,7 @@ nav a:hover{
     }
     #home img{
         width: 100%;
+        max-width: 100%;
     }
     #about,
     #services,
@@ -401,3 +421,47 @@ footer a:focus-visible{
     outline: 3px solid var(--accent-color);
     outline-offset: 4px;
 } 
+.hero-content{
+    width: 50%;
+    max-width: 600px;
+    text-align: left;
+    flex-shrink: 1;
+    
+
+}
+
+#home .primary-btn{
+    background-color: #2563EB;
+    color: #FFFFFF;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: 2px solid #2563EB;
+}
+#home .secondary-btn{
+    background-color: transparent;
+    color:#2563EB;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: 2px solid #2563EB;
+    transition: 0.3s ease;
+    
+}
+#home .primary-btn:hover{
+    background-color: #101827;
+    border-color: #101827;
+    transform: translateY(-3px);
+    transition: 0.3s ease;
+}
+#home .secondary-btn:hover{
+    background-color: #2563EB;
+    color:#FFFFFF;
+    transform: translateY(-3px);
+}
+.hero-actions{
+    display: flex;
+    gap:12px;
+    flex-wrap:wrap;
+    align-items: center;
+}
