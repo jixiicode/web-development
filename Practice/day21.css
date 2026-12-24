@@ -1,0 +1,114 @@
+.container{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    gap:20px;
+    background-color: aliceblue;
+    line-height: 2.5;
+    padding: 20px;
+
+}
+.about-content{
+    width:55%;
+}
+.about-image{
+    width:45%;
+}
+.about-image img{
+    max-width: 100%;
+    object-fit: cover;
+    height: 300px;
+    border-radius: 10%;
+}
+@media(max-width:768px){
+    .container{
+        flex-direction: column;
+    }
+    .about-content{
+        width:100%;
+        text-align: center;
+    }
+    .about-image{
+        width:100%;
+    }
+}
+.feature-grid{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0,1fr));
+    gap:20px;
+}
+.feature-card{
+    background-color: antiquewhite;
+    padding: 25px;
+    border: 2px solid black;
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+.feature-card:hover{
+    color:bisque;
+    background-color: black;
+    transform: translateY(-3px);
+}
+
+.services-grid{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap:20px;
+}
+.service-card{
+    background-color: antiquewhite;
+    padding: 25px;
+    border: 2px solid black;
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+.service-card h3{
+    color: black;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+.service-card p{
+    color:blue;
+    font-size: 16px;
+    line-height: 1.6;
+}
+.service-card:hover{
+    transform: translateY(-3px);
+    box-shadow: rgba(0, 0,0, 0.12);
+}
+@media(max-width:768px){
+    .feature-grid{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .services-grid{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        display: grid;
+    }
+}
+@media(max-width:480px){
+    .feature-grid{
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+    .services-grid{
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+        display: grid;
+    }
+}
+.btn{
+    padding: 15px;
+    background-color: aquamarine;
+    color:aliceblue;
+    border-radius: 20px;
+}
+.section-heading{
+    font-size: 16px;
+    color:blanchedalmond;
+    margin: 0;
+}
+.common-card{
+    padding: 15px;
+    background-color: yellowgreen;
+
+}
