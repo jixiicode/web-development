@@ -1,0 +1,98 @@
+header{
+    display: flex;
+    text-decoration: none;
+    justify-content: space-between;
+    text-align:center;
+    padding: 20px 5%;
+    background-color: #101827;
+    align-items: center;
+}
+nav {
+    display: flex;
+    gap:25px;
+    align-items: center;
+}
+nav a{
+    text-decoration: none;
+    color:white;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+nav a:hover{
+    color: #2563EB;
+    transition: 0.3s ease;
+}
+@media(max-width:750px){
+    nav{
+        flex-direction: row;
+        gap: 15px;
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+}
+@media(max-width:420px){
+    header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    nav{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap:10px;
+    }
+}
+.cards-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:20px;
+}
+.card{
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.card button{
+    background-color: #2563EB;
+    color: white;
+    padding: 12px 20px;
+    border:none;
+    border-radius: 8px;
+    cursor:pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+.card button:hover{
+    background-color: #1D4ED8;
+    transform: scale(1.05);
+}
+@media(max-width:750px){
+    .cards-container{
+    grid-template-columns: repeat(2, 1fr);
+}
+}
+@media(max-width:480px){
+    .cards-container{
+    grid-template-columns: repeat(1, 1fr);
+}
+}
+form{
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    border: 1px  solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px(0, 0,  0, 0.1);
+}
+input, textarea{
+    width:100%;
+    padding: 12px;
+    margin:8px 0;
+    border:1px solid #e2e8f0;
+    border-radius: 6px;
+    box-sizing:border-box;
+}
